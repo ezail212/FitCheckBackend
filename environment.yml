@@ -1,0 +1,10 @@
+name: FitCheck
+channels:
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - boto3           # AWS SDK — pre-installed on Lambda, needed locally to run/test
+      - pytest          # unit testing
+      - moto[dynamodb]  # mock DynamoDB in tests (no real AWS calls needed locally)
